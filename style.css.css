@@ -1,0 +1,143 @@
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    padding:20px;
+}
+
+.container{
+    background:white;
+    max-width:1000px;
+    margin:auto;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align:center;
+    color:#6a11cb;
+    margin-bottom:5px;
+}
+
+h3{
+    color:#2575fc;
+}
+
+input{
+    width:95%;
+    padding:8px;
+    border:1px solid #ddd;
+    border-radius:6px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    background:white;
+}
+
+th{
+    background:linear-gradient(90deg,#ff512f,#dd2476);
+    color:white;
+    padding:12px;
+}
+
+td{
+    padding:10px;
+    border:1px solid #ddd;
+}
+
+tr:nth-child(even){
+    background:#f8f9ff;
+}
+
+tr:hover{
+    background:#fff5e6;
+}
+
+button{
+    background:linear-gradient(90deg,#36d1dc,#5b86e5);
+    color:white;
+    border:none;
+    padding:12px 20px;
+    margin:10px 5px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.summary{
+    margin-top:20px;
+    padding:15px;
+    background:linear-gradient(135deg,#ffecd2,#fcb69f);
+    border-radius:10px;
+}
+
+#gst{
+    color:#e63946;
+    font-weight:bold;
+}
+
+#grandTotal{
+    color:#06d6a0;
+    font-size:32px;
+    font-weight:bold;
+}
+
+.company-name{
+    text-align:center;
+    font-size:36px;
+    font-weight:bold;
+    background:linear-gradient(90deg,#ff512f,#dd2476,#6a11cb);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+/* Print Settings */
+@media print {
+
+    button{
+        display:none;
+    }
+
+    body{
+        background:white;
+        padding:0;
+    }
+
+    .container{
+        box-shadow:none;
+        border:1px solid #000;
+    }
+
+    input{
+        border:none;
+        outline:none;
+
+        @media print {
+
+    button {
+        display:none;
+    }
+
+    body {
+        background:white;
+    }
+
+    .container {
+        box-shadow:none;
+        border:1px solid black;
+    }
+}
+    }
+}
+</style>
